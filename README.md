@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Mary.
-- 👀 I’m interested in full time jobs and internships
-- 🏫 I'm currently a senior majoring in computer science and physics.
+- 🏫 I'm a Rutgers computer science and physics graduate.
 - 📫 How to reach me - mary.buist@rutgers.edu.
 - 🌐 Check out my personal website and small business - www.mtbuist.com.
 
